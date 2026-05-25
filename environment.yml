@@ -1,0 +1,11 @@
+name: image-processing
+channels:
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+    - opencv-python
+    - numpy
+    - matplotlib
+    - Pillow
